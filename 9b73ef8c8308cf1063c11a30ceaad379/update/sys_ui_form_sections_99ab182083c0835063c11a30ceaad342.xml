@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_form_sections form_id="99ab182083c0835063c11a30ceaad342" sys_domain="global" table="x_165991_applica_0_application_deployment_request" version="3">
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-04-01 04:30:03</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>edab182083c0835063c11a30ceaad354</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_165991_applica_0_application_deployment_request" name="x_165991_applica_0_application_deployment_request" sys_domain="global" view="Default view">99ab182083c0835063c11a30ceaad342</sys_ui_form>
+            <sys_ui_section caption="NULL" display_value="" name="x_165991_applica_0_application_deployment_request" sys_domain="global" view="Default view">e4e32f4c8308cf1063c11a30ceaad34e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-04-01 04:30:03</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form action="INSERT_OR_UPDATE">
+            <name>x_165991_applica_0_application_deployment_request</name>
+            <roles/>
+            <sys_class_name>sys_ui_form</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-04-01 04:30:02</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>99ab182083c0835063c11a30ceaad342</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_165991_applica_0_application_deployment_request</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Application Deployment Request" source="x_165991_applica_0">9b73ef8c8308cf1063c11a30ceaad379</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Application Deployment Request">9b73ef8c8308cf1063c11a30ceaad379</sys_scope>
+            <sys_update_name>sys_ui_form_sections_99ab182083c0835063c11a30ceaad342</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-04-01 04:30:02</sys_updated_on>
+            <sys_user/>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_form>
+    </sys_ui_form_sections>
+</record_update>

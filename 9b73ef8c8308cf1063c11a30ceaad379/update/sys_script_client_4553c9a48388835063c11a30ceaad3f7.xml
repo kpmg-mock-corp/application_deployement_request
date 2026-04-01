@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script_client">
+    <sys_script_client action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <applies_extended>false</applies_extended>
+        <condition/>
+        <description/>
+        <field/>
+        <global>true</global>
+        <isolate_script>true</isolate_script>
+        <messages/>
+        <name>Onload</name>
+        <order/>
+        <script><![CDATA[function onLoad() {
+   //Type appropriate comment here, and begin script below
+   g_form.setValue('prod_instance_url','https://kpmgdeliverynetdemo02.service-now');
+   g_form.setValue('test_instance_url','https://dev214703.service-now.com');
+   g_form.setValue('github_branch','main');
+   g_form.setValue('github_repo_url','https://github.com/kpmg-mock-corp/cicd_demo_test');
+   g_form.setValue('test_connection_credential','6deef75083cc435063c11a30ceaad3b3');
+   g_form.setValue('prod_connection_credential','0f4655d48308035063c11a30ceaad386');
+   
+}]]></script>
+        <sys_class_name>sys_script_client</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-01 07:27:58</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>4553c9a48388835063c11a30ceaad3f7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Onload</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Application Deployment Request" source="x_165991_applica_0">9b73ef8c8308cf1063c11a30ceaad379</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Application Deployment Request">9b73ef8c8308cf1063c11a30ceaad379</sys_scope>
+        <sys_update_name>sys_script_client_4553c9a48388835063c11a30ceaad3f7</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-01 07:27:58</sys_updated_on>
+        <table>x_165991_applica_0_application_deployment_request</table>
+        <type>onLoad</type>
+        <ui_type>0</ui_type>
+        <view/>
+    </sys_script_client>
+</record_update>
